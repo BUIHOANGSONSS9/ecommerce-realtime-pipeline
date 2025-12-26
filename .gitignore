@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# VS Code settings
+.vscode/
+
+postgres_dw_data/
+checkpoint/
+
+# Spark/Airflow Logs (Rác)
+logs/
+airflow_logs/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Mac OS 
+.DS_Store
